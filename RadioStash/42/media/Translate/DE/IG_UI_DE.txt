@@ -1,0 +1,6 @@
+IGUI_DE = { 
+IGUI_RadioStash_Muldraugh = "*Ksshh... Freq. 94.2... haben eine Vorratskiste in einem von drei Haeusern in Muldraugh gelassen...*", 
+IGUI_RadioStash_Rosewood = "*Bzzt... ziehen suedlich von Rosewood ab, Munitionsversteck in einem der drei markierten Haeuser...*", 
+IGUI_RadioStash_Riverside = "*Ksshh... haben eine Militaerkiste in einem von drei Gebaeuden in Riverside versteckt...*", 
+IGUI_RadioStash_MapNote = "Das Versteck ist an einem dieser drei Orte. Die anderen sind Koeder.", 
+}

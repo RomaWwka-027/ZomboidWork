@@ -1,0 +1,6 @@
+IGUI_CN = {
+    IGUI_RadioStash_Muldraugh = "*沙沙……频率94.2……在马尔德罗的三栋房子之一里留下了补给箱……*",
+    IGUI_RadioStash_Rosewood = "*滋滋……正从罗斯伍德向南撤离，弹药藏在标记的三栋房子之一里……*",
+    IGUI_RadioStash_Riverside = "*沙沙……在河畔镇的三栋建筑之一里藏了一个军用箱……*",
+    IGUI_RadioStash_MapNote = "秘密补给点就在这三个标记之一，其余都是诱饵。",
+}
