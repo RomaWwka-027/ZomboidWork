@@ -1,8 +1,7 @@
-﻿require "StashDescriptions/StashUtil";
+require "StashDescriptions/StashUtil";
 
-local noteText = getTextOrNull("IGUI_RadioStash_MapNote") or "Схрон в одном из этих трёх мест. Остальные пустышки.";
+local noteText = getTextOrNull("IGUI_RadioStash_MapNote") or "Stash is in one of these three spots. Others are decoys.";
 
--- Малдро: все 3 крестика рядом в центральной части города
 local stashMuldraugh1 = StashUtil.newStash("RadioStash_Muldraugh_1", "Map", "Base.MuldraughMap", "Stash_AnnotedMap");
 stashMuldraugh1.daysToSpawn = "0";
 stashMuldraugh1.buildingX = 10635;
@@ -21,7 +20,6 @@ stashMuldraugh2:addStamp("X", nil, 10690, 9830, 1, 0, 0);
 stashMuldraugh2:addStamp("X", nil, 10610, 9995, 1, 0, 0);
 stashMuldraugh2:addStamp(nil, noteText, 10645, 9955, 1, 0, 0);
 
--- Роузвуд: 3 крестика рядом
 local stashRosewood1 = StashUtil.newStash("RadioStash_Rosewood_1", "Map", "Base.RosewoodMap", "Stash_AnnotedMap");
 stashRosewood1.daysToSpawn = "0";
 stashRosewood1.buildingX = 8135;
@@ -31,7 +29,6 @@ stashRosewood1:addStamp("X", nil, 8095, 11500, 1, 0, 0);
 stashRosewood1:addStamp("X", nil, 8185, 11630, 1, 0, 0);
 stashRosewood1:addStamp(nil, noteText, 8145, 11600, 1, 0, 0);
 
--- Риверсайд: 3 крестика рядом
 local stashRiverside1 = StashUtil.newStash("RadioStash_Riverside_1", "Map", "Base.RiversideMap", "Stash_AnnotedMap");
 stashRiverside1.daysToSpawn = "0";
 stashRiverside1.buildingX = 6380;

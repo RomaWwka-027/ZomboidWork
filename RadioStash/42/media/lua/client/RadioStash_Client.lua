@@ -1,9 +1,9 @@
-﻿local allowedStashes = {
+local allowedStashes = {
     {
         stashName = "RadioStash_Muldraugh_1",
         mapItem = "Base.MuldraughMap",
         phraseKey = "IGUI_RadioStash_Muldraugh",
-        fallbackText = "*Шшш... частота 94.2... оставили сундук в одном из трёх домов в Малдро...*",
+        fallbackText = "*Ksshh... freq 94.2... left a supply crate in one of three houses in Muldraugh...*",
         targetX = 10635,
         targetY = 9925,
         targetZ = 0
@@ -12,7 +12,7 @@
         stashName = "RadioStash_Muldraugh_2",
         mapItem = "Base.MuldraughMap",
         phraseKey = "IGUI_RadioStash_Muldraugh",
-        fallbackText = "*Шшш... частота 94.2... оставили сундук в одном из трёх домов в Малдро...*",
+        fallbackText = "*Ksshh... freq 94.2... left a supply crate in one of three houses in Muldraugh...*",
         targetX = 10690,
         targetY = 9830,
         targetZ = 0
@@ -21,7 +21,7 @@
         stashName = "RadioStash_Rosewood_1",
         mapItem = "Base.RosewoodMap",
         phraseKey = "IGUI_RadioStash_Rosewood",
-        fallbackText = "*Пшш... уходим из Роузвуда, сундук с припасами в одном из трёх домов...*",
+        fallbackText = "*Bzzt... heading south from Rosewood, ammo stash hidden in one of three marked houses...*",
         targetX = 8135,
         targetY = 11580,
         targetZ = 0
@@ -30,7 +30,7 @@
         stashName = "RadioStash_Riverside_1",
         mapItem = "Base.RiversideMap",
         phraseKey = "IGUI_RadioStash_Riverside",
-        fallbackText = "*Шшш... в Риверсайде спрятали сундук в одном из трёх зданий...*",
+        fallbackText = "*Ksshh... stashed a military crate in one of three buildings in Riverside...*",
         targetX = 6380,
         targetY = 5310,
         targetZ = 0
@@ -45,9 +45,12 @@ local function hasTurnedOnWalkieTalkie(inventory)
 
     for i = 0, allItems:size() - 1 do
         local radio = allItems:get(i)
-        local deviceData = radio:getDeviceData()
-        if deviceData and deviceData:getIsPortable() and deviceData:getIsTurnedOn() then
-            return true
+        local fullType = tostring(radio:getFullType())
+        if not string.find(fullType, "Tv") then
+            local deviceData = radio:getDeviceData()
+            if deviceData and deviceData:getIsTurnedOn() then
+                return true
+            end
         end
     end
     return false
@@ -70,9 +73,7 @@ local function findIndoorSquareNear(x, y, z)
     return cell:getGridSquare(x, y, z)
 end
 
--- Наполняем сундук богатым набором выжившего (оружие, патроны, медицина, еда, рюкзак)
 local function fillRichStashLoot(container)
-    -- Оружие и боеприпасы
     container:AddItem("Base.Pistol")
     container:AddItem("Base.9mmClip")
     container:AddItem("Base.9mmClip")
@@ -84,21 +85,18 @@ local function fillRichStashLoot(container)
     container:AddItem("Base.ShotgunShellsBox")
     container:AddItem("Base.HuntingKnife")
 
-    -- Снаряжение и инструменты
     container:AddItem("Base.Bag_ALICEpack")
     container:AddItem("Base.HandAxe")
     container:AddItem("Base.Torch")
     container:AddItem("Base.Battery")
     container:AddItem("Base.Battery")
 
-    -- Медицина
     container:AddItem("Base.FirstAidKit")
     container:AddItem("Base.Bandage")
     container:AddItem("Base.Bandage")
     container:AddItem("Base.Disinfectant")
     container:AddItem("Base.Pills")
 
-    -- Еда и вода
     container:AddItem("Base.CannedBeans")
     container:AddItem("Base.CannedCorn")
     container:AddItem("Base.CannedSardines")
@@ -126,7 +124,6 @@ local function spawnSingleChestStash(stashData)
     sq:AddSpecialObject(chest)
     chest:transmitCompleteItemToServer()
 
-    -- Рядом на пол кладем оружейный кейс
     sq:AddWorldInventoryItem("Base.PistolCase1", 0.5, 0.5, 0)
 
     return true
@@ -139,13 +136,31 @@ local function onEveryHourStashCheck()
     local inventory = player:getInventory()
     if not inventory then return end
 
+    local gameTime = getGameTime()
+    local worldHours = gameTime and gameTime:getWorldAgeHours() or 0
+
+    local isAfterFirstMonth = worldHours >= (30 * 24)
+    local cooldownHours = isAfterFirstMonth and (4 * 24) or (7 * 24)
+    local triggerChance = isAfterFirstMonth and 30 or 25
+
+    local modData = ModData.getOrCreate("RadioStashModData")
+    local lastTriggerHours = modData.lastTriggerHours or -9999
+
+    if (worldHours - lastTriggerHours) < cooldownHours then
+        return
+    end
+
     if hasTurnedOnWalkieTalkie(inventory) then
-        if ZombRand(100) < 25 then
+        if ZombRand(100) < triggerChance then
+            modData.lastTriggerHours = worldHours
+
             local entry = allowedStashes[ZombRand(#allowedStashes) + 1]
             local text = getTextOrNull(entry.phraseKey) or entry.fallbackText
 
             player:Say(text)
-            HaloTextHelper.addTextWithArrow(player, text, true, HaloTextHelper.getColorGreen())
+            if HaloTextHelper and HaloTextHelper.addTextWithArrow then
+                HaloTextHelper.addTextWithArrow(player, text, true, HaloTextHelper.getColorGreen())
+            end
 
             local map = instanceItem(entry.mapItem)
             if map then
@@ -156,7 +171,6 @@ local function onEveryHourStashCheck()
                 inventory:AddItem(map)
             end
 
-            local modData = ModData.getOrCreate("RadioStashModData")
             modData.activeStashes = modData.activeStashes or {}
             table.insert(modData.activeStashes, {
                 x = entry.targetX,
