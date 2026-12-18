@@ -1,8 +1,9 @@
-local allowedStashes = {
+﻿local allowedStashes = {
     {
         stashName = "RadioStash_Muldraugh_1",
         mapItem = "Base.MuldraughMap",
         phraseKey = "IGUI_RadioStash_Muldraugh",
+        fallbackText = "*Шшш... частота 94.2... оставили сундук в одном из трёх домов в Малдро...*",
         targetX = 10635,
         targetY = 9925,
         targetZ = 0
@@ -11,14 +12,16 @@ local allowedStashes = {
         stashName = "RadioStash_Muldraugh_2",
         mapItem = "Base.MuldraughMap",
         phraseKey = "IGUI_RadioStash_Muldraugh",
+        fallbackText = "*Шшш... частота 94.2... оставили сундук в одном из трёх домов в Малдро...*",
         targetX = 10690,
-        targetY = 9810,
+        targetY = 9830,
         targetZ = 0
     },
     {
         stashName = "RadioStash_Rosewood_1",
         mapItem = "Base.RosewoodMap",
         phraseKey = "IGUI_RadioStash_Rosewood",
+        fallbackText = "*Пшш... уходим из Роузвуда, сундук с припасами в одном из трёх домов...*",
         targetX = 8135,
         targetY = 11580,
         targetZ = 0
@@ -27,6 +30,7 @@ local allowedStashes = {
         stashName = "RadioStash_Riverside_1",
         mapItem = "Base.RiversideMap",
         phraseKey = "IGUI_RadioStash_Riverside",
+        fallbackText = "*Шшш... в Риверсайде спрятали сундук в одном из трёх зданий...*",
         targetX = 6380,
         targetY = 5310,
         targetZ = 0
@@ -66,6 +70,43 @@ local function findIndoorSquareNear(x, y, z)
     return cell:getGridSquare(x, y, z)
 end
 
+-- Наполняем сундук богатым набором выжившего (оружие, патроны, медицина, еда, рюкзак)
+local function fillRichStashLoot(container)
+    -- Оружие и боеприпасы
+    container:AddItem("Base.Pistol")
+    container:AddItem("Base.9mmClip")
+    container:AddItem("Base.9mmClip")
+    container:AddItem("Base.Bullets9mmBox")
+    container:AddItem("Base.Bullets9mmBox")
+    container:AddItem("Base.Bullets9mmBox")
+    container:AddItem("Base.Shotgun")
+    container:AddItem("Base.ShotgunShellsBox")
+    container:AddItem("Base.ShotgunShellsBox")
+    container:AddItem("Base.HuntingKnife")
+
+    -- Снаряжение и инструменты
+    container:AddItem("Base.Bag_ALICEpack")
+    container:AddItem("Base.HandAxe")
+    container:AddItem("Base.Torch")
+    container:AddItem("Base.Battery")
+    container:AddItem("Base.Battery")
+
+    -- Медицина
+    container:AddItem("Base.FirstAidKit")
+    container:AddItem("Base.Bandage")
+    container:AddItem("Base.Bandage")
+    container:AddItem("Base.Disinfectant")
+    container:AddItem("Base.Pills")
+
+    -- Еда и вода
+    container:AddItem("Base.CannedBeans")
+    container:AddItem("Base.CannedCorn")
+    container:AddItem("Base.CannedSardines")
+    container:AddItem("Base.TinnedSoup")
+    container:AddItem("Base.WaterBottleFull")
+    container:AddItem("Base.WaterBottleFull")
+end
+
 local function spawnSingleChestStash(stashData)
     if stashData.spawned then return false end
 
@@ -80,18 +121,12 @@ local function spawnSingleChestStash(stashData)
     container:setType("militarycrate")
     container:setExplored(true)
 
-    container:AddItem("Base.Pistol")
-    container:AddItem("Base.9mmClip")
-    container:AddItem("Base.Bullets9mmBox")
-    container:AddItem("Base.Shotgun")
-    container:AddItem("Base.ShotgunShellsBox")
-    container:AddItem("Base.CannedBeans")
-    container:AddItem("Base.WaterBottleFull")
-    container:AddItem("Base.Bandage")
+    fillRichStashLoot(container)
 
     sq:AddSpecialObject(chest)
     chest:transmitCompleteItemToServer()
 
+    -- Рядом на пол кладем оружейный кейс
     sq:AddWorldInventoryItem("Base.PistolCase1", 0.5, 0.5, 0)
 
     return true
@@ -107,7 +142,7 @@ local function onEveryHourStashCheck()
     if hasTurnedOnWalkieTalkie(inventory) then
         if ZombRand(100) < 25 then
             local entry = allowedStashes[ZombRand(#allowedStashes) + 1]
-            local text = getText(entry.phraseKey)
+            local text = getTextOrNull(entry.phraseKey) or entry.fallbackText
 
             player:Say(text)
             HaloTextHelper.addTextWithArrow(player, text, true, HaloTextHelper.getColorGreen())
