@@ -1,0 +1,7 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept (Радиоперехват)",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "Кулдаун в днях (Первые 30 дней)",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "Шанс перехвата в час % (Первые 30 дней)",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Кулдаун в днях (После 30 дней)",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Шанс перехвата в час % (После 30 дней)"
+}

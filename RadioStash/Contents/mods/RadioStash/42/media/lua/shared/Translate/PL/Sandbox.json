@@ -1,0 +1,7 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept (Przechwytywanie Radia)",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "Czas odnowienia w dniach (Pierwsze 30 dni)",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "Szansa na godzine % (Pierwsze 30 dni)",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Czas odnowienia w dniach (Po 30 dniach)",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Szansa na godzine % (Po 30 dniach)"
+}

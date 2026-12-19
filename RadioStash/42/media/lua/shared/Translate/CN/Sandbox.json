@@ -1,0 +1,7 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept (无线电截获补给)",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "冷却天数（前30天）",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "每小时截获概率 %（前30天）",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "冷却天数（30天后）",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "每小时截获概率 %（30天后）"
+}

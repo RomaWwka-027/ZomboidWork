@@ -1,0 +1,8 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "Cooldown Days (First 30 Days)",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "Hourly Intercept Chance % (First 30 Days)",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Cooldown Days (After 30 Days)",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Hourly Intercept Chance % (After 30 Days)"
+}
+

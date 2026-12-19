@@ -1,0 +1,41 @@
+VERSION = 1,
+
+option RadioStash.CooldownDaysMonth1
+{
+    type = integer,
+    min = 1,
+    max = 60,
+    default = 7,
+    page = RadioStash,
+    translation = RadioStash_CooldownDaysMonth1,
+}
+
+option RadioStash.TriggerChanceMonth1
+{
+    type = integer,
+    min = 1,
+    max = 100,
+    default = 25,
+    page = RadioStash,
+    translation = RadioStash_TriggerChanceMonth1,
+}
+
+option RadioStash.CooldownDaysAfterMonth1
+{
+    type = integer,
+    min = 1,
+    max = 60,
+    default = 4,
+    page = RadioStash,
+    translation = RadioStash_CooldownDaysAfterMonth1,
+}
+
+option RadioStash.TriggerChanceAfterMonth1
+{
+    type = integer,
+    min = 1,
+    max = 100,
+    default = 30,
+    page = RadioStash,
+    translation = RadioStash_TriggerChanceAfterMonth1,
+}

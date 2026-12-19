@@ -1,0 +1,7 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept (Funkabfang)",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "Abklingzeit in Tagen (Erste 30 Tage)",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "Stuendliche Chance % (Erste 30 Tage)",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Abklingzeit in Tagen (Nach 30 Tagen)",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Stuendliche Chance % (Nach 30 Tagen)"
+}

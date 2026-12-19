@@ -1,0 +1,7 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept (Intercepcion de Radio)",
+    "Sandbox_RadioStash_CooldownDaysMonth1": "Dias de enfriamiento (Primeros 30 dias)",
+    "Sandbox_RadioStash_TriggerChanceMonth1": "Probabilidad por hora % (Primeros 30 dias)",
+    "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Dias de enfriamiento (Despues de 30 dias)",
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Probabilidad por hora % (Despues de 30 dias)"
+}

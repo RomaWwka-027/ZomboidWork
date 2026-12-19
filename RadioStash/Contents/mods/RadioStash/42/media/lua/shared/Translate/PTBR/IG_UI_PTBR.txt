@@ -1,0 +1,6 @@
+IGUI_PTBR = { 
+IGUI_RadioStash_Muldraugh = "*Ksshh... freq 94.2... deixamos uma caixa de suprimentos em uma de tres casas em Muldraugh...*", 
+IGUI_RadioStash_Rosewood = "*Bzzt... indo para o sul de Rosewood, esconderijo de municao em uma das tres casas marcadas...*", 
+IGUI_RadioStash_Riverside = "*Ksshh... escondemos um bau militar em um de tres predios em Riverside...*", 
+IGUI_RadioStash_MapNote = "O esconderijo esta em um desses tres pontos. Os outros sao iscas.", 
+}

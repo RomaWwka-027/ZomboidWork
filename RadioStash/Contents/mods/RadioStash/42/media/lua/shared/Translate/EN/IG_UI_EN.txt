@@ -1,0 +1,6 @@
+IGUI_EN = {
+    IGUI_RadioStash_Muldraugh = "*Ksshh... freq 94.2... left a supply crate in one of three houses in Muldraugh...*",
+    IGUI_RadioStash_Rosewood = "*Bzzt... heading south from Rosewood, ammo stash hidden in one of three marked houses...*",
+    IGUI_RadioStash_Riverside = "*Ksshh... stashed a military crate in one of three buildings in Riverside...*",
+    IGUI_RadioStash_MapNote = "Stash is in one of these three spots. Others are decoys.",
+}
