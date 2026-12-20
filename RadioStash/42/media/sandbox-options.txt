@@ -39,3 +39,21 @@ option RadioStash.TriggerChanceAfterMonth1
     page = RadioStash,
     translation = RadioStash_TriggerChanceAfterMonth1,
 }
+
+option RadioStash.EliteCooldownDays
+{
+    type = integer,
+    min = 1,
+    max = 60,
+    default = 10,
+    page = RadioStash,
+    translation = RadioStash_EliteCooldownDays,
+}
+
+option RadioStash.EnableLouisvilleMilitary
+{
+    type = boolean,
+    default = true,
+    page = RadioStash,
+    translation = RadioStash_EnableLouisvilleMilitary,
+}

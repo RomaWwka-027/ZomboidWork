@@ -3,5 +3,7 @@
     "Sandbox_RadioStash_CooldownDaysMonth1": "Jours de recharge (30 premiers jours)",
     "Sandbox_RadioStash_TriggerChanceMonth1": "Chance par heure % (30 premiers jours)",
     "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Jours de recharge (Apres 30 jours)",
-    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Chance par heure % (Apres 30 jours)"
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Chance par heure % (Apres 30 jours)",
+    "Sandbox_RadioStash_EliteCooldownDays": "Recharge des depots d'elite et Louisville (Jours)",
+    "Sandbox_RadioStash_EnableLouisvilleMilitary": "Activer les signaux militaires de Louisville (Radio militaire uniquement)"
 }

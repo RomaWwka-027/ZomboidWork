@@ -1,0 +1,15 @@
+{
+    "IGUI_RadioStash_Muldraugh":  "*Ksshh... Freq 94.2... habe eine Vorratskiste in einem von drei Haeusern in Muldraugh gelassen...*",
+    "IGUI_RadioStash_Rosewood":  "*Bzzt... ziehen suedlich von Rosewood ab, Versteck in einem von drei markierten Haeusern...*",
+    "IGUI_RadioStash_Riverside":  "*Ksshh... habe eine Kiste in einem von drei Gebaeuden in Riverside versteckt...*",
+    "IGUI_RadioStash_EchoCreek":  "*Ksshh... Vorraete an einem von drei markierten Punkten nahe Echo Creek abgeworfen...*",
+    "IGUI_RadioStash_Irvington":  "*Bzzt... Ausruestung in einem von drei Gebaeuden in Irvington gelagert...*",
+    "IGUI_RadioStash_Brandenburg":  "*Ksshh... Versteck in einem von drei Gebaeuden in Brandenburg hinterlassen...*",
+    "IGUI_RadioStash_Ekron":  "*Bzzt... Notfallausruestung in einem von drei Gebaeuden in Ekron versteckt...*",
+    "IGUI_RadioStash_Type_military":  "*Ksshh... Patrouille hat Ersatzmunition und eine Pistole in einem von drei Haeusern gelassen...*",
+    "IGUI_RadioStash_Type_survivor":  "*Bzzt... ziehen nach Norden, Werkzeuge und Konserven in einem von drei Gebaeuden...*",
+    "IGUI_RadioStash_Type_medical":  "*Ksshh... Sanitaeter hat Erste-Hilfe-Sets und Antibiotika in einem von drei Haeusern versteckt...*",
+    "IGUI_RadioStash_Type_mechanic":  "*Bzzt... voller Benzinkanister und Werkzeug in einer von drei markierten Garagen...*",
+    "IGUI_RadioStash_GroupDepot":  "*MAYDAY... unser 8-Mann-Trupp hat das Industrielager aufgegeben, Generator, Waffen und Essen fuer eine Woche sind noch drin...*",
+    "IGUI_RadioStash_Louisville":  "*[VERSCHLUESSELTER MILITAERKANAL]... Aufklaerungseinheit Bravo hinter dem Checkpoint Louisville verloren. Schweres Arsenal an markierten Koordinaten...*"
+}

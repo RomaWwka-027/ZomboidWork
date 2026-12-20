@@ -1,0 +1,15 @@
+{
+    "IGUI_RadioStash_Muldraugh":  "*Ksshh... freq 94.2... j\u0027ai laisse une caisse de ravitaillement dans l\u0027une des trois maisons a Muldraugh...*",
+    "IGUI_RadioStash_Rosewood":  "*Bzzt... cap au sud de Rosewood, cachette dissimulee dans l\u0027une des trois maisons marquees...*",
+    "IGUI_RadioStash_Riverside":  "*Ksshh... j\u0027ai cache une caisse dans l\u0027un des trois batiments a Riverside...*",
+    "IGUI_RadioStash_EchoCreek":  "*Ksshh... ravitaillement depose a l\u0027un des trois points marques pres d\u0027Echo Creek...*",
+    "IGUI_RadioStash_Irvington":  "*Bzzt... equipement planque dans l\u0027un des trois batiments a Irvington...*",
+    "IGUI_RadioStash_Brandenburg":  "*Ksshh... cachette laissee dans l\u0027un des trois batiments a Brandenburg...*",
+    "IGUI_RadioStash_Ekron":  "*Bzzt... materiel d\u0027urgence cache dans l\u0027un des trois batiments a Ekron...*",
+    "IGUI_RadioStash_Type_military":  "*Ksshh... la patrouille a laisse des munitions et une arme de poing dans l\u0027une des trois maisons...*",
+    "IGUI_RadioStash_Type_survivor":  "*Bzzt... on part vers le nord, outils et conserves laisses dans l\u0027un des trois batiments...*",
+    "IGUI_RadioStash_Type_medical":  "*Ksshh... un medecin a cache des trousses de soins et des antibiotiques dans l\u0027une des trois maisons...*",
+    "IGUI_RadioStash_Type_mechanic":  "*Bzzt... bidon d\u0027essence plein et outils laisses dans l\u0027un des trois garages marques...*",
+    "IGUI_RadioStash_GroupDepot":  "*MAYDAY... notre groupe de 8 a abandonne l\u0027entrepot industriel, generateur, armes et une semaine de vivres a l\u0027interieur...*",
+    "IGUI_RadioStash_Louisville":  "*[CANAL MILITAIRE CHIFFRE]... Unite Bravo perdue apres le barrage de Louisville. Arsenal lourd aux coordonnees marquees...*"
+}

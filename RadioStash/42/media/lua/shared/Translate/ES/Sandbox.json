@@ -3,5 +3,7 @@
     "Sandbox_RadioStash_CooldownDaysMonth1": "Dias de enfriamiento (Primeros 30 dias)",
     "Sandbox_RadioStash_TriggerChanceMonth1": "Probabilidad por hora % (Primeros 30 dias)",
     "Sandbox_RadioStash_CooldownDaysAfterMonth1": "Dias de enfriamiento (Despues de 30 dias)",
-    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Probabilidad por hora % (Despues de 30 dias)"
+    "Sandbox_RadioStash_TriggerChanceAfterMonth1": "Probabilidad por hora % (Despues de 30 dias)",
+    "Sandbox_RadioStash_EliteCooldownDays": "Enfriamiento de depositos elite y Louisville (Dias)",
+    "Sandbox_RadioStash_EnableLouisvilleMilitary": "Activar senales militares de Louisville (Solo radio militar)"
 }

@@ -1,0 +1,59 @@
+module RadioStash
+{
+    imports
+    {
+        Base
+    }
+
+    item EchoCreekMap
+    {
+        DisplayCategory = Cartography,
+        ItemType = base:map,
+        Weight = 0.2,
+        Icon = Map,
+        Map = EchoCreekMap,
+        SurvivalGear = true,
+        StaticModel = MapInHand,
+        WorldStaticModel = Map,
+        Tags = base:ignorezombiedensity,
+    }
+
+    item IrvingtonMap
+    {
+        DisplayCategory = Cartography,
+        ItemType = base:map,
+        Weight = 0.2,
+        Icon = Map,
+        Map = IrvingtonMap,
+        SurvivalGear = true,
+        StaticModel = MapInHand,
+        WorldStaticModel = Map,
+        Tags = base:ignorezombiedensity,
+    }
+
+    item BrandenburgMap
+    {
+        DisplayCategory = Cartography,
+        ItemType = base:map,
+        Weight = 0.2,
+        Icon = Map,
+        Map = BrandenburgMap,
+        SurvivalGear = true,
+        StaticModel = MapInHand,
+        WorldStaticModel = Map,
+        Tags = base:ignorezombiedensity,
+    }
+
+    item EkronMap
+    {
+        DisplayCategory = Cartography,
+        ItemType = base:map,
+        Weight = 0.2,
+        Icon = Map,
+        Map = EkronMap,
+        SurvivalGear = true,
+        StaticModel = MapInHand,
+        WorldStaticModel = Map,
+        Tags = base:ignorezombiedensity,
+    }
+}
