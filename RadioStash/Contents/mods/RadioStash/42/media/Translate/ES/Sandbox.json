@@ -1,0 +1,17 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept",
+    "Sandbox_RadioStash_EarlyCooldownDays": "Tiempo de espera (Primeros 30 dias)",
+    "Sandbox_RadioStash_EarlyCooldownDays_tooltip": "Dias en el juego antes de la siguiente intercepcion durante los primeros 30 dias.",
+    "Sandbox_RadioStash_EarlyHourlyChance": "Probabilidad por hora % (Primeros 30 dias)",
+    "Sandbox_RadioStash_EarlyHourlyChance_tooltip": "Probabilidad cada hora de interceptar una senal con una radio encendida.",
+    "Sandbox_RadioStash_LateCooldownDays": "Tiempo de espera (Despues de 30 dias)",
+    "Sandbox_RadioStash_LateCooldownDays_tooltip": "Dias en el juego antes de la siguiente intercepcion pasados 30 dias.",
+    "Sandbox_RadioStash_LateHourlyChance": "Probabilidad por hora % (Despues de 30 dias)",
+    "Sandbox_RadioStash_LateHourlyChance_tooltip": "Probabilidad cada hora de interceptar una senal despues del dia 30.",
+    "Sandbox_RadioStash_EliteCooldownDays": "Enfriamiento de almacenes y Louisville (dias)",
+    "Sandbox_RadioStash_EliteCooldownDays_tooltip": "Enfriamiento independiente para almacenes industriales (10%) y canal cifrado de Louisville (5%).",
+    "Sandbox_RadioStash_EnableLouisville": "Activar transmisiones cifradas de Louisville",
+    "Sandbox_RadioStash_EnableLouisville_tooltip": "Si esta activo, las radios militares pueden interceptar arsenales en Louisville.",
+    "Sandbox_RadioStash_RealisticRadio": "Fisica de radio realista (Alcance, altura, clima y Electricidad)",
+    "Sandbox_RadioStash_RealisticRadio_tooltip": "Tiene en cuenta la potencia de la radio, la altura (Z >= 1), tormentas y la habilidad de Electricidad."
+}

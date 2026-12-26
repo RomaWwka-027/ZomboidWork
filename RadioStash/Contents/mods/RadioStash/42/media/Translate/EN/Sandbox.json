@@ -1,0 +1,17 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept",
+    "Sandbox_RadioStash_EarlyCooldownDays": "Intercept Cooldown (First 30 Days)",
+    "Sandbox_RadioStash_EarlyCooldownDays_tooltip": "In-game days before the next radio intercept during the first 30 days.",
+    "Sandbox_RadioStash_EarlyHourlyChance": "Hourly Intercept Chance % (First 30 Days)",
+    "Sandbox_RadioStash_EarlyHourlyChance_tooltip": "Percentage chance each in-game hour to intercept a stash broadcast while carrying an active radio.",
+    "Sandbox_RadioStash_LateCooldownDays": "Intercept Cooldown (After 30 Days)",
+    "Sandbox_RadioStash_LateCooldownDays_tooltip": "In-game days before the next radio intercept after 30 days have passed.",
+    "Sandbox_RadioStash_LateHourlyChance": "Hourly Intercept Chance % (After 30 Days)",
+    "Sandbox_RadioStash_LateHourlyChance_tooltip": "Percentage chance each in-game hour to intercept a stash broadcast after day 30.",
+    "Sandbox_RadioStash_EliteCooldownDays": "Elite Group Depot & Louisville Cooldown (Days)",
+    "Sandbox_RadioStash_EliteCooldownDays_tooltip": "Separate cooldown for rare industrial group depots (10%) and encrypted Louisville military broadcasts (5%).",
+    "Sandbox_RadioStash_EnableLouisville": "Enable Encrypted Louisville Broadcasts",
+    "Sandbox_RadioStash_EnableLouisville_tooltip": "If enabled, Military Walkie Talkies (WalkieTalkie5 & service vehicles) can intercept heavy arsenal caches in Louisville.",
+    "Sandbox_RadioStash_RealisticRadio": "Realistic Radio Physics (Range, Altitude, Weather & Electrical)",
+    "Sandbox_RadioStash_RealisticRadio_tooltip": "Accounts for radio tier, floor height (Z >= 1), storm interference, and Electrical skill precision."
+}

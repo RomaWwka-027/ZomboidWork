@@ -1,0 +1,17 @@
+{
+    "Sandbox_RadioStash": "Radio Stash Intercept",
+    "Sandbox_RadioStash_EarlyCooldownDays": "Abklingzeit (Erste 30 Tage)",
+    "Sandbox_RadioStash_EarlyCooldownDays_tooltip": "Spieltage bis zum naechsten Funkspruch in den ersten 30 Tagen.",
+    "Sandbox_RadioStash_EarlyHourlyChance": "Stuendliche Chance % (Erste 30 Tage)",
+    "Sandbox_RadioStash_EarlyHourlyChance_tooltip": "Wahrscheinlichkeit pro Spielstunde, einen Funkspruch abzufangen.",
+    "Sandbox_RadioStash_LateCooldownDays": "Abklingzeit (Nach 30 Tagen)",
+    "Sandbox_RadioStash_LateCooldownDays_tooltip": "Spieltage bis zum naechsten Funkspruch nach 30 Tagen.",
+    "Sandbox_RadioStash_LateHourlyChance": "Stuendliche Chance % (Nach 30 Tagen)",
+    "Sandbox_RadioStash_LateHourlyChance_tooltip": "Wahrscheinlichkeit pro Spielstunde nach Tag 30.",
+    "Sandbox_RadioStash_EliteCooldownDays": "Abklingzeit Lager & Louisville (Tage)",
+    "Sandbox_RadioStash_EliteCooldownDays_tooltip": "Separate Abklingzeit fuer Industrielager (10%) und Louisville-Kanal (5%).",
+    "Sandbox_RadioStash_EnableLouisville": "Verschluesselte Louisville-Funksprueche aktivieren",
+    "Sandbox_RadioStash_EnableLouisville_tooltip": "Wenn aktiviert, koennen Militaerfunkgeraete Arsenale in Louisville abfangen.",
+    "Sandbox_RadioStash_RealisticRadio": "Realistische Funkphysik (Reichweite, Hoehe, Wetter & Elektrotechnik)",
+    "Sandbox_RadioStash_RealisticRadio_tooltip": "Beruecksichtigt Funkgeraet-Stufe, Stockwerkhoehe (Z >= 1), Sturmstoerungen und Elektrotechnik."
+}

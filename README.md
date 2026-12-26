@@ -1,117 +1,168 @@
-Radio Stash Intercept \[Project Zomboid Build 42 / MP]
+\# Radio Stash Intercept \[Build 42 / MP]
 
 
 
-A gameplay mod for Project Zomboid (Build 42) written in Lua that turns portable Walkie Talkies into a dynamic scavenging and exploration system for both Singleplayer and Multiplayer (Co-op \& Dedicated Servers).
+\*\*Radio Stash Intercept\*\* turns portable Walkie Talkies and vehicle radios into a real endgame survival tool in Project Zomboid (Build 42). Keep a turned-on radio in your inventory, belt, backpack, or vehicle to intercept survivor transmissions and receive Annotated Maps leading to hidden supply caches.
 
 
 
-Features \& Version History
+Created by \*\*Whiskey Bar Studio\*\*.
 
 
 
+\---
 
 
-Version 1.2 (Current)
 
+\## Key Features
 
+\- \*\*Full Multiplayer (Co-op \& Dedicated Server) Support:\*\* Server-side validation and anti-dupe protection.
 
-• 4 Built-in Build 42 Town Maps: Custom cartography items (EchoCreekMap, IrvingtonMap, BrandenburgMap, EkronMap) registered via ItemType = base:map and MapUtils.initDefaultStyleV3, spawning naturally in world loot (gloveboxes, gas stations, post offices, bookstores) as well as via radio intercepts.
+\- \*\*Realistic Radio Interference:\*\* Severe weather and signal distance affect interception quality and static noise.
 
-• 6 Distinct Stash Types \& Lore Notes:
+\- \*\*Native Build 42 StashSystem Integration:\*\* Loot spawns naturally inside containers across the entire marked building (including upper floors and basements).
 
-&#x09;• Military Cache: Hardcore patrol sidearm, ammo, and field gear.
+\- \*\*7 Towns + Rare Depots:\*\* Muldraugh, Rosewood, Riverside, Brandenburg, Echo Creek, Ekron, Irvington, plus rare Industrial Group Depots and Louisville Military caches (with 3 randomized stash locations per town).
 
-&#x09;• Survivor Stash: Carpentry tools, canned rations, and water.
+\- \*\*Atmospheric Radio Chatter:\*\* Varied survivor broadcasts across all 8 languages and a rare (1%) hidden radio frequency easter egg.
 
-&#x09;• Medical Drop: First aid kit, surgical needle, disinfectant, and antibiotics.
+\- \*\*Customizable Sandbox Options:\*\* Cooldown days, hourly intercept chance, and Louisville toggle in 8 languages.
 
-&#x09;• Mechanic Stash: Full gas can, jack, lug wrench, and tire pump.
+\- \*\*8 Supported Languages:\*\* English, Russian, Spanish, Portuguese (BR), German, French, Polish, Chinese.
 
-&#x09;• Rare Industrial Group Depot (10% chance): Spawns 3 containers in industrial warehouses with a portable generator, multi-weapon arsenal, and a week's supply of food and water for a 5–10 person squad.
 
-&#x09;• Encrypted Louisville Arsenal (5% chance, Military Walkie Talkies only): Endgame military drop near the Louisville perimeter with assault rifles, body armor, surgical supplies, and fuel.
 
-• Independent Elite Cooldown: A separate configurable 10-day cooldown governs rare Group Depots and Louisville Arsenal broadcasts without blocking regular survivor transmissions.
+\## Balance
 
-• Full Build 42 JSON Localization: Complete IG\_UI.json, ItemName.json, and Sandbox.json translations across 8 languages (EN, RU, ES, PTBR, DE, FR, PL, CN).
+\- \*\*First 30 days:\*\* 7-day cooldown after each intercept (25% hourly chance).
 
+\- \*\*After 30 days:\*\* 4-day cooldown (30% hourly chance) as towns run dry and food spoils.
 
+\- \*\*Elite Group Depots (10%) \& Louisville Military Arsenal (5%, Military Walkie only):\*\* Separate 10-day cooldown.
 
-Version 1.1
 
 
+\---
 
-• Singleplayer \& Multiplayer Architecture: Clean client-server separation (sendClientCommand / OnClientCommand + ModData sync) ensuring shared world cooldowns, synchronized stash generation, and anti-dupe protection.
 
-• Customizable Sandbox Options: Dedicated Sandbox tab allowing server admins and players to adjust cooldown days, hourly trigger chances, and Louisville signal toggles.
 
+\## Project Structure
 
 
-Version 1.0
 
+```text
 
+ZomboidWork/
 
-• Core Radio Intercept \& Annotated Maps: Hourly Walkie Talkie signal checks awarding annotated maps with 3 red X stamps (1 real stash + 2 decoys) and dynamic indoor container spawning (LoadGridsquare).
+└── RadioStash/
 
+&#x20;   ├── preview.png
 
+&#x20;   ├── workshop.txt
 
-Project Structure (Build 42)
+&#x20;   └── Contents/
 
+&#x20;       └── mods/
 
-RadioStash/
+&#x20;           └── RadioStash/
 
-└── 42/
+&#x20;               ├── 42/
 
-&#x20;   ├── mod.info
+&#x20;               │   ├── mod.info
 
-&#x20;   ├── poster.png
+&#x20;               │   ├── poster.png
 
-&#x20;   └── media/
+&#x20;               │   └── media/
 
-&#x20;       ├── sandbox-options.txt                  # Custom Sandbox parameters (6 options)
+&#x20;               │       ├── sandbox-options.txt
 
-&#x20;       ├── scripts/
+&#x20;               │       ├── lua/
 
-&#x20;       │   └── RadioStash\_Items.txt             # Custom B42 map item definitions (base:map)
+&#x20;               │       │   ├── client/
 
-&#x20;       └── lua/
+&#x20;               │       │   │   ├── RadioStash\_Client.lua
 
-&#x20;           ├── client/
+&#x20;               │       │   │   └── ISUI/
 
-&#x20;           │   ├── RadioStash\_Client.lua        # Walkie Talkie \& military radio detection, UI feedback
+&#x20;               │       │   │       └── Maps/
 
-&#x20;           │   └── ISUI/Maps/
+&#x20;               │       │   │           └── RadioStash\_WorldMaps.lua
 
-&#x20;           │       └── RadioStash\_WorldMaps.lua # B42 V3 map bounds for Brandenburg, Echo Creek, Ekron, Irvington
+&#x20;               │       │   ├── server/
 
-&#x20;           ├── server/
+&#x20;               │       │   │   └── Items/
 
-&#x20;           │   ├── RadioStash\_Server.lua        # Server-side cooldowns, 6 stash loot tables \& anti-dupe spawner
+&#x20;               │       │   │       └── RadioStash\_Distributions.lua
 
-&#x20;           │   └── Items/
+&#x20;               │       │   └── shared/
 
-&#x20;           │       └── RadioStash\_Distributions.lua # World loot table injection for new town maps
+&#x20;               │       │       ├── RadioStash\_Server.lua
 
-&#x20;           └── shared/
+&#x20;               │       │       ├── StashDescriptions/
 
-&#x20;               ├── StashDescriptions/
+&#x20;               │       │       │   └── RadioStash\_Maps.lua
 
-&#x20;               │   └── RadioStash\_Maps.lua      # Annotated map definitions \& 3-marker decoy logic
+&#x20;               │       │       └── Translate/
 
-&#x20;               └── Translate/                   # JSON localization (IG\_UI, ItemName, Sandbox) for 8 languages
+&#x20;               │       │           └── \[CN, DE, EN, ES, FR, PL, PTBR, RU]
 
+&#x20;               │       ├── scripts/
 
+&#x20;               │       │   └── RadioStash\_Items.txt
 
+&#x20;               │       └── Translate/
 
+&#x20;               │           └── \[CN, DE, EN, ES, FR, PL, PTBR, RU]
 
-Custom Lua / Luau Scripting \& Modding Commissions
+&#x20;               └── common/
 
+```
 
 
-Available for custom Project Zomboid (B41/B42 SP \& MP) mods and Roblox (Luau) game systems.
 
-• Discord: @wths228 | @whiskeeeyy
+\---
+
+
+
+\## Changelog
+
+
+
+\### v1.3 — Weather Interference, Native Building Stashes \& Atmospheric Chatter
+
+\- Added realistic radio interference mechanics (weather and distance impact on signal quality).
+
+\- Switched stash loot spawning to the native Build 42 `StashSystem` across containers in the entire marked building.
+
+\- Added 3 randomized stash locations per town for varied exploration and maximum SP/MP stability.
+
+\- Expanded survivor radio intercepts with varied lore messages across all 8 languages + added a rare (1%) hidden frequency easter egg.
+
+
+
+\### v1.2 — New B42 Towns, Themed Stashes \& Military Frequencies
+
+\- Added Brandenburg, Echo Creek, Ekron, and Irvington.
+
+\- Added Industrial Group Depots and elite Louisville Military caches.
+
+\- Added full localization across 8 languages.
+
+
+
+\---
+
+
+
+\## Links \& Contacts
+
+\- Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3858154832
+
+\- Workshop ID: `3858154832` | Mod ID: `RadioStash`
+
+\- Discord: @wths228 | @whiskeeeyy
+
+
 
 
 
